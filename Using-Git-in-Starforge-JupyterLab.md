@@ -23,11 +23,8 @@ SSH is the most secure and reliable method in this environment.
 Open **Terminal** in JupyterLab and run:
 
 ```bash
-ssh-keygen -t ed25519 -C "your-email@company.com" -f ~/.ssh/id_ed25519
+ssh-keygen -t ed25519 -N "" -f ~/.ssh/id_ed25519
 ```
-
-Press **Enter** when asked for a passphrase
-(or set one if you prefer extra security).
 
 This creates:
 
