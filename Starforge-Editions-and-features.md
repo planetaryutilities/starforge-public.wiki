@@ -21,8 +21,8 @@
 | EARS  requirements AI agent | ✅ | ✅ | ✅ | ✅ |
 | Jama AI integration agent | ✅ |  | ✅ |  |
 | TWC AI simulation agent | ✅ | ✅ | ✅ | ✅ |
-
-
+| Jupyterlab integration | ✅ | ✅ | ✅ | ✅ |
+| Git integration | ✅ | ✅ | ✅ | ✅ |
 
 
 
