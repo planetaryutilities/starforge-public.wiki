@@ -15,6 +15,7 @@
 | Excel linked data integration |  |  | ✅ |  |
 | Sedaro Satellite integration | ✅ |  | ✅ |  |
 | Distributed model management | ✅ | ✅ | ✅ | ✅ |
+| SysML v2 API support | ✅ | ✅ | ✅ | ✅ |
 | SysML v2 model baselining, visual diff for textual models | ✅ | ✅ | ✅ | ✅ |
 | SysML v2 AI authoring agent | ✅ | ✅ | ✅ | ✅ |
 | SysML v2 OOSEM AI agent (Sandy in the pocket) | ✅ | ✅ | ✅ | ✅ |
@@ -23,6 +24,7 @@
 | TWC AI simulation agent | ✅ | ✅ | ✅ | ✅ |
 | Jupyterlab integration | ✅ | ✅ | ✅ | ✅ |
 | Git integration | ✅ | ✅ | ✅ | ✅ |
+
 
 
 
