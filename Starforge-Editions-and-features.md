@@ -24,6 +24,8 @@
 | TWC AI simulation agent | ✅ | ✅ | ✅ | ✅ |
 | Jupyterlab integration | ✅ | ✅ | ✅ | ✅ |
 | Git integration | ✅ | ✅ | ✅ | ✅ |
+| Extensible agentic framework | ✅ | ✅ | ✅ | ✅ |
+| Customizable AI agents | ✅ | ✅ | ✅ | ✅ |
 
 
 
