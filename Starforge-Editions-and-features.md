@@ -2,7 +2,9 @@
 |---------|----------------|-----------------|-----------------|------------------|
 | SysML v2 visualization Standard |  | ✅ |  | ✅ |
 | SysML v2 visualization Tom Sawyer | ✅ |  | ✅ |  |
-| Design View | ✅ | ✅ | ✅ | ✅ |
+| SysML v2 model authoring and validation | ✅ | ✅ | ✅ | ✅ |
+| SysML v2 model evaluation | ✅ | ✅ | ✅ | ✅ |
+| Engineering Design View | ✅ | ✅ | ✅ | ✅ |
 | Executable SCXML state machines and visualization | ✅ | ✅ | ✅ | ✅ |
 | Marketplace | ✅ | ✅ | ✅ |  |
 | Cost breakdown | ✅ | ✅ | ✅ |  |
@@ -13,8 +15,6 @@
 | Excel linked data integration |  |  | ✅ |  |
 | Sedaro Satellite integration | ✅ |  | ✅ |  |
 | Distributed model management | ✅ | ✅ | ✅ | ✅ |
-| SysML v2 model authoring and validation | ✅ | ✅ | ✅ | ✅ |
-| SysML v2 model evaluation | ✅ | ✅ | ✅ | ✅ |
 | SysML v2 model baselining, visual diff for textual models | ✅ | ✅ | ✅ | ✅ |
 | SysML v2 AI authoring agent | ✅ | ✅ | ✅ | ✅ |
 | SysML v2 OOSEM AI agent (Sandy in the pocket) | ✅ | ✅ | ✅ | ✅ |
