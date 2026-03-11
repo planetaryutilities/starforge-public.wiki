@@ -12,5 +12,6 @@
 | Simulink integration |  |  | ✅ |  |
 | Excel integration |  |  | ✅ |  |
 | Sedaro Satellite integration | ✅ |  | ✅ |  |
+| Distributed model management | ✅ | ✅ | ✅ | ✅ |
 
 
