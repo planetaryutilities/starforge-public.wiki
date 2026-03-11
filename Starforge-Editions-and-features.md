@@ -27,7 +27,7 @@
 | Extensible agentic framework | ✅ | ✅ | ✅ | ✅ |
 | Customizable AI agents | ✅ | ✅ | ✅ | ✅ |
 | SSO integration | ✅ | ✅ |  | |
-| Scalable on k8s on prem, Saas, or cloud | ✅ | ✅ | ✅ | ✅ |
+| Scalable on k8s on-prem, Saas, or cloud deployments | ✅ | ✅ |  |  |
 
 
 
