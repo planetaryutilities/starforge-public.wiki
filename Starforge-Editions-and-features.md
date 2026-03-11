@@ -7,8 +7,8 @@
 | Marketplace | ✅ | ✅ | ✅ |  |
 | Cost breakdown | ✅ | ✅ | ✅ |  |
 | Schedule breakdown | ✅ | ✅ | ✅ |  |
-| Omniverse model generation | ✅ |  |  |  |
-| Paraview visualization | ✅ |  |  |  |
+| Omniverse model generation (GPU) | ✅ |  |  |  |
+| Paraview visualization (GPU) | ✅ |  |  |  |
 | Simulink co-simulation integration |  |  | ✅ |  |
 | Excel linked data integration |  |  | ✅ |  |
 | Sedaro Satellite integration | ✅ |  | ✅ |  |
