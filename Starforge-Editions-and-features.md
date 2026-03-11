@@ -6,9 +6,9 @@
 | SysML v2 model evaluation | ✅ | ✅ | ✅ | ✅ |
 | Engineering Design View | ✅ | ✅ | ✅ | ✅ |
 | Executable SCXML state machines and visualization | ✅ | ✅ | ✅ | ✅ |
-| Marketplace | ✅ | ✅ | ✅ |  |
-| Cost breakdown | ✅ | ✅ | ✅ |  |
-| Schedule breakdown | ✅ | ✅ | ✅ |  |
+| Engineering Marketplace | ✅ | ✅ | ✅ |  |
+| Project Cost breakdown | ✅ | ✅ | ✅ |  |
+| Project Schedule breakdown | ✅ | ✅ | ✅ |  |
 | NVIDIA Omniverse model generation (GPU) | ✅ |  |  |  |
 | Paraview visualization (GPU) | ✅ |  |  |  |
 | Simulink co-simulation integration |  |  | ✅ |  |
