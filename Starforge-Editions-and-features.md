@@ -17,11 +17,12 @@
 | Excel linked data integration |  |  | ✅ |  |
 | Sedaro Satellite integration | ✅ |  | ✅ |  |
 | Onshape CAD Integration | ✅ | ✅ | ✅ | ✅ |
+| Jama integration | ✅ |  | ✅ |  |
 | Distributed model management | ✅ | ✅ | ✅ | ✅ |
 | SysML v2 AI authoring agent | ✅ | ✅ | ✅ | ✅ |
 | SysML v2 OOSEM AI agent (Sandy in the pocket) | ✅ | ✅ | ✅ | ✅ |
 | EARS  requirements AI agent | ✅ | ✅ | ✅ | ✅ |
-| Jama AI integration agent | ✅ |  | ✅ |  |
+| Jama AI agent | ✅ |  | ✅ |  |
 | TWC AI simulation agent | ✅ | ✅ | ✅ | ✅ |
 | Extensible agentic framework | ✅ | ✅ | ✅ | ✅ |
 | Customizable AI agents | ✅ | ✅ | ✅ | ✅ |
