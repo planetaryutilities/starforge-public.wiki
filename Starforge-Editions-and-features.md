@@ -6,7 +6,6 @@
 | SysML v2 model evaluation | ✅ | ✅ | ✅ | ✅ |
 | SysML v2 API support | ✅ | ✅ | ✅ | ✅ |
 | SysML v2 model baselining, visual diff for textual models | ✅ | ✅ | ✅ | ✅ |
-| Engineering Environment|
 | Engineering Design View | ✅ | ✅ | ✅ | ✅ |
 | Executable SCXML state machines and visualization | ✅ | ✅ | ✅ | ✅ |
 | Engineering Marketplace | ✅ | ✅ | ✅ |  |
