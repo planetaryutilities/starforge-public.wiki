@@ -18,7 +18,7 @@ SSH is the most secure and reliable method in this environment.
 
 ---
 
-## 1️⃣ Generate an SSH Key (One Time Only)
+## Generate an SSH Key (One Time Only)
 
 Open **Terminal** in JupyterLab and run:
 
