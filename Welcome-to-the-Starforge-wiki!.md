@@ -1,4 +1,3 @@
-Welcome to the Starforge wiki!
 
 # Content
 * [Editions and features](https://github.com/planetaryutilities/starforge-public/wiki/Starforge-Editions-and-features)
