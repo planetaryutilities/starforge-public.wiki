@@ -132,3 +132,10 @@ Open SCXML visualization panel
 
 Run ```scxml_co_sim_viz.ipynb```
 <img alt="image" src="https://github.com/user-attachments/assets/df2897af-8170-4010-82fc-2d18670005f4" />
+
+# Settings
+## Starforge Settings
+<img width="1227" height="1498" alt="image" src="https://github.com/user-attachments/assets/4de37600-6b0e-4a17-9e00-1824196bd71c" />
+
+## SysML v2 Settings
+<img width="1673" height="1807" alt="image" src="https://github.com/user-attachments/assets/c16582d4-53e8-437b-a286-e7e1e8ea0d03" />
