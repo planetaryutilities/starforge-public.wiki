@@ -133,6 +133,26 @@ Open SCXML visualization panel
 Run ```scxml_co_sim_viz.ipynb```
 <img alt="image" src="https://github.com/user-attachments/assets/df2897af-8170-4010-82fc-2d18670005f4" />
 
+# Sedaro Satellite integration
+Starforge integrates with [Sedaro](https://www.sedaro.com/), using SysML v2 as a backend technology.
+Starforge generates Sedaro models so they are consistent with CAD models (e.g. OnShape)
+or 3D virtual environments (e.g. NVIDIA's Omniverse)
+<img alt="image" src="https://github.com/user-attachments/assets/af506591-0b43-428d-8be2-a4dbe74a4e87" />
+
+# Omnivere Integration
+Starforge integrates with [NVIDIA Omniverse](https://www.nvidia.com/en-us/omniverse/?ncid=pa-srch-goog-661188&_bt=799737181142&_bk=nvidia%20omniverse&_bm=p&_bn=g&_bg=195532292073&gad_source=1&gad_campaignid=23643218875&gbraid=0AAAAAD4XAoEOS9BhNRlFxpoW3olhTJULo&gclid=Cj0KCQjwv-LOBhCdARIsAM5hdKch0r-lOSvhhSWGbNJedXyBavgNu5QMTGYQug2nZ-bzbLfEYydN8AAaAhYpEALw_wcB)
+Starforge generates Omniverse models so they are consistent with CAD models (e.g. OnShape)
+or other co-simulation environments (e.g. Sedaro)
+
+<img alt="image" src="https://github.com/user-attachments/assets/758efd53-49d9-4061-8c00-5cf86768e079" />
+
+# Onshape Integration
+Starforge integrates with [Onshape](https://www.onshape.com/en/)
+Starforge generates Onsapemodels so they are consistent with 3D virtual environments (e.g. NVIDIA's Omniverse)
+or other co-simulation environments (e.g. Sedaro)
+<img alt="image" src="https://github.com/user-attachments/assets/db421627-d976-4f21-b703-d9accc22205f" />
+
+
 # Settings
 ## Starforge Settings
 <img alt="image" src="https://github.com/user-attachments/assets/4de37600-6b0e-4a17-9e00-1824196bd71c" />
