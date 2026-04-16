@@ -3,6 +3,7 @@
 | SysML v2 visualization Standard |  | ✅ |  | ✅ |
 | SysML v2 visualization Tom Sawyer | ✅ |  | ✅ |  |
 | SysML v2 model authoring and validation | ✅ | ✅ | ✅ | ✅ |
+| SysML v2 full context assist | ✅ | ✅ | ✅ | ✅ |
 | SysML v2 model evaluation | ✅ | ✅ | ✅ | ✅ |
 | SysML v2 API support | ✅ | ✅ | ✅ | ✅ |
 | SysML v2 model baselining, visual diff for textual models | ✅ | ✅ | ✅ | ✅ |
