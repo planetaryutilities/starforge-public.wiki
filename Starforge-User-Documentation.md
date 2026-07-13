@@ -1,6 +1,6 @@
 # Jupyterlab Environment
 * Starforge works in a Jupyterlab Environment
-_Screenshot unavailable in the public wiki. The original pasted GitHub attachment is no longer publicly retrievable and needs to be recaptured._
+![Jupyterlab Environment](https://raw.githubusercontent.com/planetaryutilities/starforge-public/main/images/wiki/SF01.png)
 
 # AI Chat
 * Open the AI chat in the upper left
