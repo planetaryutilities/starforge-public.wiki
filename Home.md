@@ -1,5 +1,6 @@
 Welcome to the Starforge wiki! 
 # Content
+* [Starforge Setup Guide](https://github.com/planetaryutilities/starforge-public/wiki/Starforge-Setup-Guide)
 * [Editions and features](https://github.com/planetaryutilities/starforge-public/wiki/Starforge-Editions-and-features)
 * [User documentation](https://github.com/planetaryutilities/starforge-public/wiki/Starforge-User-Documentation)
 * [Using Git in Jupyterlab](https://github.com/planetaryutilities/starforge-public/wiki/Using-Git-in-Starforge-JupyterLab)
