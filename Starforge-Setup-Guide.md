@@ -112,7 +112,7 @@ docker login artifactory.starforge.app
 3. Enter your credentials when prompted.
 4. You'll see a **Login Succeeded** message when it works.
 
-`[SCREENSHOT: docker login success output]`
+
 
 ---
 
