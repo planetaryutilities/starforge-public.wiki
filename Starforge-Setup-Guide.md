@@ -151,8 +151,20 @@ docker compose up -d
 
 2. Seed the Flexo organization:
 
+**[Mac]**
 ```
 ./flexo-mms-dev/seed-org.sh
+```
+
+**[Linux]**
+```
+./flexo-mms-dev/seed-org.sh
+```
+
+If the above command doesn't work on your Linux machine, use this one instead:
+
+```
+./flexo-mms-dev/seed-org-ubuntu.sh
 ```
 
 
