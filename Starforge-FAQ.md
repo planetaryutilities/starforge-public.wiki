@@ -550,6 +550,157 @@ For instructions on using the environment, see [[Starforge User Documentation]].
 
 ---
 
+# Knowledge Management and DEMA
+
+## How does Starforge relate to Data Element Mapping and Analysis (DEMA)?
+
+DEMA and Starforge address complementary parts of the Digital Thread problem.
+
+DEMA is a methodology for discovering, mapping, and analyzing how information actually flows through an organization, down to individual data elements. It is particularly useful for identifying hidden processes, manual transfers, inconsistent terminology, duplicated information, and disconnected data flows.
+
+Starforge and Flexo provide infrastructure for making those discovered relationships persistent, versioned, queryable, and operational.
+
+A useful way to think about the relationship is:
+
+**DEMA discovers the thread → Flexo manages the thread → Starforge makes the thread accessible and usable.**
+
+DEMA itself identifies MBSE and SysML as mechanisms that can represent and manage the data elements and interconnections uncovered through the DEMA process. :contentReference[oaicite:0]{index=0}
+
+---
+
+## Does Starforge replace DEMA?
+
+No.
+
+Starforge does not replace the process-discovery and elicitation activities that DEMA provides.
+
+DEMA is specifically designed to uncover information that may not yet exist in any formal model, including:
+
+- undocumented data exchanges
+- manual information transfers
+- tribal knowledge
+- inconsistent terminology
+- hidden dependencies between activities
+- information stored in unexpected locations
+
+A modeling or knowledge-management platform cannot automatically discover all of this simply by connecting existing repositories.
+
+Once those relationships are understood, however, Starforge and Flexo can help turn them into durable engineering knowledge rather than leaving them only in diagrams, spreadsheets, or process documentation.
+
+---
+
+## How can Flexo support knowledge management?
+
+Flexo can serve as a version-controlled semantic knowledge and model infrastructure.
+
+Instead of treating knowledge only as documents, Flexo can represent engineering concepts and their relationships explicitly.
+
+For example, an organization could represent:
+
+- engineering concepts
+- data elements
+- system elements
+- activities
+- artifacts
+- requirements
+- analyses
+- people and roles
+- authoritative repositories
+- relationships between those resources
+
+This makes the information queryable and allows relationships to be managed under configuration control.
+
+Flexo is particularly useful where knowledge changes over time because the model and its relationships can be associated with versions, branches, and baselines.
+
+---
+
+## Does all enterprise knowledge have to be represented in SysML v2?
+
+No.
+
+SysML v2 is an important semantic backbone for engineering information in Starforge, but not every piece of enterprise knowledge has to become a SysML element.
+
+Different domains can maintain their own representations and authoritative sources.
+
+For example:
+
+- requirements may remain in a requirements management system
+- geometry may remain in CAD
+- simulation results may remain in the analysis environment
+- organizational or process knowledge may use a different semantic model
+- system architecture can be represented in SysML v2
+
+Starforge connects these sources through APIs, mappings, transformations, and Digital Thread relationships.
+
+The objective is a **connected engineering knowledge environment**, not one universal model containing everything.
+
+---
+
+## How can DEMA results be represented in Flexo?
+
+Many DEMA concepts map naturally into a semantic graph.
+
+For example:
+
+| DEMA concept | Possible representation |
+| --- | --- |
+| Functional Activity | Activity or behavior |
+| Data Vessel | Artifact, document, file, or repository resource |
+| Data Element | Semantic resource or model property |
+| Data Element Instance | Versioned occurrence of a data element |
+| Actor | Person, organization, role, or software service |
+| Place where data resides | Repository or storage relationship |
+| Linked Instance ID | Graph relationship |
+| Manual Handling | Property of a transfer |
+| Data Format | Metadata |
+| Current / Improved State | Model versions or baselines |
+
+The DEMA Data Element Level View already captures identifiers, functional activities, data vessels, predecessor relationships, formats, storage locations, actors, and whether transfers are manual. These are all concepts that can be represented explicitly rather than remaining only in a spreadsheet. :contentReference[oaicite:1]{index=1}
+
+---
+
+## How can Starforge help with terminology and knowledge disconnects?
+
+DEMA has demonstrated that different stakeholders frequently use different terms for the same activities, tools, repositories, and engineering concepts.
+
+Those terminology differences can lead to misunderstandings, errors, and additional work. DEMA provides a method for discovering these inconsistencies. :contentReference[oaicite:2]{index=2}
+
+Starforge and Flexo can help operationalize the agreed terminology.
+
+For example, a concept can be associated with:
+
+- a preferred name
+- alternative names
+- a definition
+- related system elements
+- the responsible organization
+- the authoritative data source
+- producing and consuming activities
+
+This allows terminology management to move beyond a static glossary and become part of the engineering knowledge environment itself.
+
+---
+
+## What role does AI play in knowledge management within Starforge?
+
+The AI is primarily an accessibility and orchestration layer over the engineering knowledge.
+
+It is not intended to become the authoritative knowledge repository.
+
+For example, an engineer could ask:
+
+> "Where does this parameter come from?"
+
+or:
+
+> "Which analyses and requirements depend on this data element?"
+
+The AI can interpret the question, query the relevant models and repositories, follow relationships, and present the result.
+
+The underlying knowledge remains in managed models, repositories, and deterministic engineering services.
+
+This separation allows conversational access to engineering knowledge without making the LLM itself the source of truth.
+
 # Additional Questions
 
 Starforge is evolving rapidly. If something is unclear or you have an integration or architecture question that is not covered here, please open an issue in the public Starforge support repository.
