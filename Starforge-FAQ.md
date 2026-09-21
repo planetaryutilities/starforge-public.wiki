@@ -223,8 +223,6 @@ Early integrations may be exploratory or change frequently as schemas, models, a
 
 As an interface stabilizes, it can be promoted into a more persistent service or digital-thread integration.
 
-During the September 2026 discussion, the term **data weave** was suggested for this more adaptable precursor to a stable digital-thread or data-fabric integration. This is a useful architectural concept, but it is not currently a formal Starforge component or product term.
-
 ---
 
 ## Does Starforge copy all engineering data into one repository?
